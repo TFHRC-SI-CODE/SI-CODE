@@ -2,7 +2,7 @@
 
 Welcome to the **CODE** repository, a central hub for transportation-related super intelligence models, data pipelines, and research implementations.
 
-Please see the <a href="https://tfhrc-ai-code.github.io/SI-CODE/" target="_blank" rel="noopener noreferrer">user guide</a>.
+Please see the <a href="https://tfhrc-si-code.github.io/SI-CODE/" target="_blank" rel="noopener noreferrer">user guide</a>.
 
 ---
 
@@ -20,6 +20,6 @@ This repository hosts SI case studies, pre-trained model weights, and field-test
 
 We welcome contributions from state DOTs, researchers, and industry partners:
 
-1. Review the **<a href="https://tfhrc-ai-code.github.io/SI-CODE/contribution-guide/" target="_blank" rel="noopener noreferrer">Contribution Guide</a>** on our documentation site.
+1. Review the **<a href="https://tfhrc-si-code.github.io/SI-CODE/contribution-guide/" target="_blank" rel="noopener noreferrer">Contribution Guide</a>** on our documentation site.
 2. Format your case study using the template located at `docs/templates/case-study-template.md`.
 3. Open a Pull Request against the `main` branch.
