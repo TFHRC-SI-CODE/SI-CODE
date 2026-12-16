@@ -12,6 +12,8 @@ Please see the <a href="https://tfhrc-si-code.github.io/SI-CODE/" target="_blank
 
 Learn more about [FHWA's SI Deployment Center of Excellence (COE)](https://highways.dot.gov/ai-coe)
 
+Please follow [FHWA’s SI CODE Community of Practice (COP)](./docs/Community of Practice.md)
+
 ---
 
 ## Our Goal
